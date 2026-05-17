@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bhuveda-green: #059669; /* emerald-600 */
+  --color-bhuveda-green-dark: #047857; /* emerald-700 */
+  --color-bhuveda-green-light: #10b981; /* emerald-500 */
+  
+  --color-corporate-blue: #1e3a8a; /* blue-900 */
+  --color-corporate-blue-light: #2563eb; /* blue-600 */
+  --color-corporate-blue-dark: #172554; /* blue-950 */
+}
+
+/* Custom Utilities */
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+}
+/* ===== FIX SCROLL & SPACING ISSUE ===== */
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+}
+
+main {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+section {
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
